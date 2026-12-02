@@ -7,13 +7,13 @@
 </head>
 <body>
   <div class="main-container">
-    <img src="images/logo.png" alt="Beach" class="main-img">
+    <img src="images/roshen_2110.jpg" alt="Beach" class="main-img">
     <div class="headline-bar">
-      <span class="headline-highlight">ROSHEN</span>
+      <span class="headline-highlight">Welcome to our candy shop!</span>
       <nav class="main-nav">
-        <a href="index.html">Home</a> | 
-        <a href="pages/beaches.html">Beaches</a> | 
-        <a href="pages/hotels.html">Hotels</a>
+        <a href="Roshen.php">Home</a> | 
+        <a href="pages/products.php">Products</a>  
+        
       </nav>
     </div>
   </div>

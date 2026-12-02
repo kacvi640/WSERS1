@@ -60,3 +60,40 @@ body {
     cursor: pointer;
 }
 .top-bar:hover{background-color: blue;}
+style{body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+    }
+  
+    .top-bar a {
+      color: #111;
+      text-decoration: none;
+      font-size: 2vw;
+      font-family: 'Times New Roman', Times, serif;
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      box-sizing: border-box;
+    }
+    .main-img {
+      display: block;
+      margin: 2vw auto 0 auto;
+      max-width: 60vw;
+      width: 100%;
+      height: auto;
+      border-radius: 0;
+    }
+    .caption-bar {
+      max-width: 60vw;
+      margin: 2vw auto 0 auto;
+      border-top: 5px solid #111;
+      padding-top: 1vw;
+    }
+    .caption-bar h2 {
+      font-family: 'Oswald', Arial, sans-serif;
+      font-size: 2vw;
+      letter-spacing: 2px;
+      margin: 0;
+      font-weight: 400;
+    }}

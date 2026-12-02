@@ -9,7 +9,7 @@
   <div class="main-container">
     <img src="images/logo.png" alt="Beach" class="main-img">
     <div class="headline-bar">
-      <span class="headline-highlight">HOLIDAY IN PORTUGAL</span>
+      <span class="headline-highlight">ROSHEN</span>
       <nav class="main-nav">
         <a href="index.html">Home</a> | 
         <a href="pages/beaches.html">Beaches</a> | 
@@ -17,5 +17,5 @@
       </nav>
     </div>
   </div>
-</body>0.
+</body>
 </html>

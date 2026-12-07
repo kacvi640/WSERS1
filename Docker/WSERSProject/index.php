@@ -13,10 +13,14 @@
 </head>
 <title>Home</title>
 <body>
+
 <?php
    include_once("commonCode.php");
+  ?> 
+  <h2><?= $translations["HomePageWelcome"] ?></h2>
+  <?php
    navigationBar("Home",$lang);
    ?>
-<h2><?= $translations["HomePageWelcome"] ?></h2>
+
 </body>
 </html>

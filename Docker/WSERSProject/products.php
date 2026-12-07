@@ -6,29 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css?t=<?= time(); ?>">
-    <style>
-        img {
-            border: 1px solid #6e0707;
-            border-radius: 50px;
-            padding: 35px;
-            width: 300px;
-        }
-
-        .products {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-        }
-    </style>
 </head>
 
 <body>
      <?php 
      include_once("commonCode.php");
+?>
+    <h2><?= $translations["ProductsPage"] ?></h2>
+<?php 
      navigationBar("Products",$lang);
      ?>
 
-    <h2><?= $translations["ProductsPage"] ?></h2>
+    
     <div id="mainPage">
         <?php
         $nameofproducts = ["GelSet", "NailDrill", "NailFiles", "NailSet", "PolyGel"];

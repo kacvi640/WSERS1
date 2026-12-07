@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Best products from Roshen</title>
-  <link rel="stylesheet" href="../style.css">
+   <link rel="stylesheet" href="style.css?<?= time()?>">
   <style>
     body {
       margin: 0;

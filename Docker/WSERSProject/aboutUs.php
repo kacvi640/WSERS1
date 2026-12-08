@@ -12,7 +12,6 @@
    include_once("commonCode.php");
    navigationBar("About Us",$lang);
    ?>
-    <h1><?= $translations["AboutPageMain"] ?></h1>
    
      <div class="mainPageContent">
     <h2><?= $translations["AboutPageMain"] ?></h2>

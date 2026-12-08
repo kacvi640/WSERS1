@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <h1 style="background-color: rgb(237, 56, 243); text-align: center;"<?= $translations["ContactBtn"] ?></h1>
+    <h1 style="background-color: rgb(237, 56, 243); text-align: center;"<?= $translations["ContactBtn"] ?>></h1>
 
     <div id="mainPage">
         <?php

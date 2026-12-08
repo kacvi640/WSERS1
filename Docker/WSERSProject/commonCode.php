@@ -6,7 +6,7 @@ if(isset($_GET["lang"]))
     }
 $translations = [];
  
-$fileTranslation = fopen("translations.csv", "r");
+$fileTranslation = fopen("Translations.csv", "r");
 while (!feof($fileTranslation)) {
     $anotherLineOfText = fgets($fileTranslation);
     $oneLineArray = explode(";", $anotherLineOfText);

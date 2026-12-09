@@ -4,12 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css?t=<?= time(); ?>">
-    <style>
-        nav a{
-            color: rgb(47, 42, 42);
-            text-shadow: 1px 1px 2px #630101;
-        }
-    </style>
 </head>
 <title>Home</title>
 <body>

@@ -24,18 +24,22 @@ while (!feof($fileTranslation)) {
  function navigationBar($activePage , $language){
     global $translations;
     ?>
-        <nav>
+    <nav>
     <ul>
-       <h1><li><a href="index.php?lang?<?= $language ?>" <?php if ($activePage=="Home"){print "class='active'";}?>><?= $translations["HomeBtn"] ?></a></li></h1>
-        <h1><li><a href="products.php?lang?<?= $language ?>" <?php if ($activePage=="Products"){print "class='active'";}?>><?= $translations["ProductsBtn"] ?></a></li></h1>
-        <h1><li><a href="aboutUs.php?lang?<?= $language ?>" <?php if ($activePage=="About Us"){print "class='active'";}?>><?= $translations["AboutBtn"] ?></a></li></h1>
-        <h1><li><a href="contact.php?lang?<?= $language ?>" <?php if ($activePage=="Contact"){print "class='active'";}?>><?= $translations["ContactBtn"] ?></a></li></h1>
+        <li><a href="index.php?lang=<?= $language ?>" <?php if ($activePage == "Home"){print "class='active'";}?>><?= $translations["HomeBtn"] ?></a></li>
+        <li><a href="products.php?lang=<?= $language ?>" <?php if ($activePage == "Products"){print "class='active'";}?>><?= $translations["ProductsBtn"] ?></a></li>
+        <li><a href="contact.php?lang=<?= $language ?>" <?php if ($activePage == "Contact"){print "class='active'";}?>><?= $translations["ContactBtn"] ?></a></li>
+        <li><a href="aboutUs.php?lang=<?= $language ?>" <?php if ($activePage == "About"){print "class='active'";}?>><?= $translations["AboutBtn"] ?></a></li>
 
     </ul>
-     <ul id="language-selector">
-            <li><a href="index.php?lang=EN" <?php if ($language =="EN") print ('class="active"')?>;>English</a></li>
-            <li><a href="index.php?lang=RU"<?php if ($language =="RU") print ('class="active"')?>;>Russian</a></li>
-        </ul>
+    <ul>
+        <li><a href="Login.php?lang=<?= $language ?>" <?php if ($activePage == "Login"){print "class='active'";}?>><?= $translations["LoginBtn"] ?></a></li>
+        <li><a href="Register.php?lang=<?= $language ?>" <?php if ($activePage == "Register"){print "class='active'";} ?>><?= $translations["RegisterBtn"] ?></a></li>
+    </ul>
+    <ul id="language-selector">
+            <li><a href="?lang=EN" <?php if ($language =="EN") print ('class="active"')?>;>English</a></li>
+            <li><a href="?lang=RU"<?php if ($language =="RU") print ('class="active"')?>;>Russian</a></li>
+    </ul>
 </nav>
 <?php
-    }  ?>
+    }?>

@@ -152,17 +152,6 @@ h3 {
   object-fit: cover;
 }
 
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  max-width: 420px;
-  margin: 8px auto 0;
-  padding: 28px;
-  background: var(--paper);
-  border: 1px solid var(--line);
-}
-
 form div {
   display: flex;
   flex-direction: column;

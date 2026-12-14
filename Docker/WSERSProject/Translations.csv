@@ -13,4 +13,17 @@ ContactEmail;Email address:;Наша почта:
 ContactPhone;Phone number:;Номер телефона:
 ContactAddress;Also you could come to our office at address:;А так же вы можете прийти к нам в офис:
 LoginBtn;Login;Логин
+RegistrationForm;Registration Form;Форма для регистрации
 RegisterBtn;Register;Зарегистрироваться
+Username;Username;Имя пользователя
+YourEmailAddress;Your email address;Ваша почта
+FullName;Full name;Полное имя
+YourAge;Your age;Ваш возрост
+Password;Password;Пароль
+RepeatPassword;Repeat password;Повторите пароль
+Gender;Gender;Пол
+Male;Male;Мужской
+Female;Female;Женский
+Register;Register;Зарегистрироваться
+Done!Wesavedyourdata.;Done! We saved your data.;Вы зарегистрированы.
+Sorry.Usernameisalreadytaken!;Sorry. Username is already taken!;Используйте другое имя!

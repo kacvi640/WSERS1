@@ -20,10 +20,11 @@
         
         if (isset($_POST["username"],$_POST["emailaddress"],$_POST["fullName"],$_POST["age"],$_POST["gender"])){
             print("We are processing your request!");
-            $fielUsers = fopen("users.csv", "r");
+            $userisOkToBeCreated = true;
+            $fileUsers = fopen("users.csv", "r");
 
-            while(count($fielUsers)){
-                $anotherUser = fgets($fielUsers);
+            while(!feof($fileUsers)){
+                $anotherUser = fgets($fileUsers);
                 $userDataArrays = explode(";", $anotherUser);
             
             if(count($userDataArrays) == 6){
@@ -35,9 +36,9 @@
             }
         }
         if($userisOkToBeCreated){
-            $fielUsers = fopen("Users.csv","a");
+            $fileUsers = fopen("users.csv","a");
             $NewUserData = $_POST["username"].";".$_POST["emailaddress"].";".$_POST["fullName"].";".$_POST["age"].";".$_POST["gender"]."\n";
-            fputs($fielUsers, $NewUserData);
+            fputs($fileUsers, $NewUserData);
             print ("Done! We saved your data.");
         }
         else{
@@ -46,17 +47,19 @@
         }
         else{
         ?>
-        <h1>Registration form</h1>
+        <h1><?= $translations['RegistrationForm'] ?></h1>
         <form method="POST" id="registrationForm">
-            <div>Username: <input type="text" name="userName"></div>
-            <div>Your email address: <input type="text" name= ""emailAddress></div>
-            <div>Your full name: <input type="text" name="fullName"></div>
-            <div>Your age: <input type="number" name="age"></div>
-            <div>Genger: <select name="gender">
-                        <option>Male</option>
-                        <option>Female</option>
-                    </select><br></div> 
-        <button type="submit"> Register </button>
+            <div><?= $translations['Username'] ?><input type="text" name="userName"></div>
+            <div><?= $translations['YourEmailAddress'] ?> <input type="text" name= ""emailAddress></div>
+            <div><?= $translations['FullName'] ?><input type="text" name="fullName"></div>
+            <div><?= $translations['YourAge'] ?><input type="number" name="age"></div>
+            <div><?= $translations['Password'] ?><input type="password" name="password"></div>
+            <div><?= $translations['RepeatPassword'] ?><input type="password" name="repeatPassword"></div>
+            <div><?= $translations['Gender'] ?><select name="gender">
+                        <option><?= $translations['Male'] ?></option>
+                        <option><?= $translations['Female'] ?></option>
+                        </select><br></div> 
+        <button type="submit"> <?= $translations['Register'] ?> </button>
         </form>
         <?php
         }

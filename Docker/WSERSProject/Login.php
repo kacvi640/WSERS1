@@ -17,7 +17,7 @@
         ?>
          <?php
         if (isset($_GET["username"])) {
-            print "Hello" . $_GET["username"];
+            print "Hello " . $_GET["username"];
         } else {
         ?>
             <form method="GET">

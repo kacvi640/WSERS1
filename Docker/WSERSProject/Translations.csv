@@ -1,5 +1,5 @@
 ﻿StringID;StringEN;StringRU
-HomePageWelcome;Welcome to our nail shop;Добро пожаловать в наш магазин!
+HomePageWelcome;Welcome to our nail shop!;Добро пожаловать в наш магазин!
 AboutPageMain;We have premium products, and we are always trying to improve our services. We founded our company in 2022, and we did a lot of job, to make our service better and better for you.;У нас вы найдете только премиум продукты, и мы стараемся быть лучше для вас.Мы создали эту компанию в 2022 году,мы старалимь как могли и будем становиться лучше и лучше для вас!!!
 HomeBtn;Home;Главная
 ProductsBtn;Products;Товары
@@ -15,13 +15,13 @@ ContactAddress;Also you could come to our office at address:;А так же вы
 LoginBtn;Login;Логин
 RegistrationForm;Registration Form;Форма для регистрации
 RegisterBtn;Register;Зарегистрироваться
-Username;Username;Имя пользователя
-YourEmailAddress;Your email address;Ваша почта
-FullName;Full name;Полное имя
-YourAge;Your age;Ваш возрост
-Password;Password;Пароль
-RepeatPassword;Repeat password;Повторите пароль
-Gender;Gender;Пол
+Username;Username:;Имя пользователя:
+YourEmailAddress;Your email address:;Ваша почта:
+FullName;Full name:;Полное имя:
+YourAge;Your age:;Ваш возрост:
+Password;Password:;Пароль:
+RepeatPassword;Repeat password:;Повторите пароль:
+Gender;Gender:;Пол:
 Male;Male;Мужской
 Female;Female;Женский
 Register;Register;Зарегистрироваться

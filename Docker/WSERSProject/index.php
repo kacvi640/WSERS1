@@ -15,6 +15,7 @@
   <?php
    navigationBar("Home",$lang);
    ?>
+   <img src="images/welcome.png" width="500" height="300" id="welcome">
 
 </body>
 </html>

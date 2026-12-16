@@ -27,7 +27,7 @@
                 $anotherUser = fgets($fileUsers);
                 $userDataArrays = explode(";", $anotherUser);
             
-            if(count($userDataArrays) == 6){
+            if(count($userDataArrays) == 5){
                 print($userDataArrays[0] . "<br>");
                 if($_POST["username"] == $userDataArrays[0]){
                     $userisOkToBeCreated = false;
